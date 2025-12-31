@@ -1,0 +1,3 @@
+The cat sat on the mat. Cat is a cute animal.
+Dogs and cats are friends. I love my cat.
+Python is fun and powerful.
